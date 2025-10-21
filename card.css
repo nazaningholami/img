@@ -1,0 +1,16 @@
+     .item{
+            height: 80%;
+            width: 80%;
+            font-size: 20px;
+            font-family: monospace;
+            border: 2px solid slategray;
+            background-color: white;
+            box-shadow: 12px 12px 12px rgb(111, 109, 109);
+            color:black;
+            text-align: center;
+            margin: 0 auto;
+            
+        }
+        img{
+            border: 2px solid black;
+        }
